@@ -9,7 +9,7 @@ To use this project and contribute to Dingzhen Rent Account, we need to deploy i
 Please clone the project locally before using.
 
 ## 直接使用 NodeJS / Using NodeJS Directly
-此项目对[nodejs](https://nodejs.org/zh)版本需求不高，使用lts版本即可，可以查看nodejs官网来安装nodejs。
+此项目对[nodejs](https://nodejs.org/zh-cn)版本需求不高，使用lts版本即可，可以查看nodejs官网来安装nodejs。
 
 The project doesn't require a specific NodeJS version; LTS is sufficient. You can check the [NodeJS](https://nodejs.org/en) website for installation.
 
